@@ -1,0 +1,43 @@
+<% layout("/layouts/boilerplate")-%>
+<br><br>
+<div class="row">
+    <div class="col-8 offset-2">
+    <h2>Create a New Listing</h2>
+    <form method="POST" action="/listings" novalidate class="needs-validation">
+        <div class="mb-3">
+        <label for="title" class="form-label">Title</label><br>
+        <input name="listing[title]" placeholder="Enter title" type="text" class="form-control" required>
+        <div class="invalid-feedback">Please enter a title!!</div>
+    </div>
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label><br>
+             <textarea name="listing[description]"  class="form-control" required></textarea>
+        <div class="invalid-feedback">Please give a description!!</div>
+            </div>
+        <div>
+            <label fo r="image" class="form-label">Image</label><br>
+            <input name="listing[image]" placeholder="Enter image url/link:" type="text" class="form-control">
+        </div>
+        <div class="row">
+        <div class="mb-3 col-4">
+            <label for="price" class="form-label">Price</label><br>
+             <input name="listing[price]" placeholder="Enter price" type="number" class="form-control" required>
+        <div class="invalid-feedback">Price should be valid!!</div>
+            </div>
+        <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">Country</label><br>
+             <input name="listing[country]" placeholder="Enter country" type="text" class="form-control" required>
+        
+        <div class="invalid-feedback">Country should be valid!!</div>    </div>
+        </div>
+        <div class="mb-3 ">
+            <label for="location" class="form-label">Location</label><br>
+            <input name="listing[location]" placeholder="Enter location" type="text" class="form-control" required>
+        
+        <div class="invalid-feedback">Location should be valid!!</div></div>
+       
+        <br><br>
+        <button class="btn add-btn">Add</button>
+    </form>
+    </div>
+</div>
